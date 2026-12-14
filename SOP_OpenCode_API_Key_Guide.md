@@ -1,14 +1,5 @@
 # SOP-OpenCode API Key Setup & User Guide
 
-| Document control | |
-|---|---|
-| **Title** | SOP-OpenCode API Key Setup & User Guide |
-| **Version** | 1.5 |
-| **Effective date** | 12/12/2026 |
-| **Recommended by** | IT Team |
-
-> Converted from `SOP_OpenCode_API_Key_Guide.docx` (version 1.0), updated with the approved paid model pricing list and the Scripting QA free-model list on 2026-12-14.
-
 ## Contents
 
 1. [Overview, Credit Policy & Security Rules](#1-overview-credit-policy--security-rules)
@@ -39,7 +30,7 @@
 - **IT-Team Provided Key:** The IT Team provides a shared OpenRouter API key (`sk-or-v1-...`) for all users. The key is available in **Epassword Safe**, in the **team-it** vault under the **AI-model-key** folder. **If you cannot access the key, contact Team IT.**
 - **Backup-Only Usage Policy:** This key is strictly for backup/secondary work-related usage when primary tools are unavailable. **It is not intended for daily use.**
 - **Credit Limit:** Initial limit is **$1.00 / week**. This limit may be increased depending on the organisation's needs and approval.
-- **Paid, privacy-safe models only:** The approved models are paid endpoints selected because they are **data-retention safe** — the provider does not train on your prompts and does not retain prompt data (OpenRouter shows these with a green shield, **Privacy: Private**). Free (`:free`) models are **not** approved for work data.
+- **Paid, privacy-safe models only:** The approved models are paid endpoints selected because they are **data-retention safe** — the provider does not train on your prompts and does not retain prompt data. Free (`:free`) models are **not** approved for work data.
 - **Security Rules:** Never share the API key outside the team, and never commit the key, `.env` files, or `auth.json` to Git repositories.
 
 ## 2. Recommended AI Models ($1/Week Budget)
