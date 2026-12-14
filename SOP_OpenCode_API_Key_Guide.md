@@ -63,17 +63,17 @@ All models below are **paid** and **data-retention safe** (no training on prompt
 
 Scripting QA users may use the following **free** (`:free`) models for QA scripting, test automation, and prompt experimentation. They cost **$0** and therefore do not consume the $1.00/week budget. Like the paid list, this list **will be updated based on security and price**.
 
-| # | Model ID | Type |
+| # | Model ID | |
 |---:|---|---|
-| 1 | `nvidia/nemotron-3.5-super-vl:free` | Vision-language |
-| 2 | `google/gemma-4-31b-it:free` | Text |
-| 3 | `google/gemma-4-26b-a4b-it:free` | Text |
-| 4 | `nvidia/nemotron-3.5-lightning:free` | Text |
-| 5 | `nvidia/nemotron-3-ultra-550b-a55b:free` | Text |
-| 6 | `nvidia/nemotron-3.5-embed-1b:free` | Embedding |
-| 7 | `nvidia/nemotron-3.5-embed-8b:free` | Embedding |
-| 8 | `nvidia/nemotron-3.5-rerank-8b:free` | Reranker |
-| 9 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | Multimodal reasoning |
+| 1 | `nvidia/nemotron-3.5-super-vl:free
+| 2 | `google/gemma-4-31b-it:free`
+| 3 | `google/gemma-4-26b-a4b-it:free`
+| 4 | `nvidia/nemotron-3.5-lightning:free`
+| 5 | `nvidia/nemotron-3-ultra-550b-a55b:free`
+| 6 | `nvidia/nemotron-3.5-embed-1b:free`
+| 7 | `nvidia/nemotron-3.5-embed-8b:free` 
+| 8 | `nvidia/nemotron-3.5-rerank-8b:free` 
+| 9 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | 
 
 > [!CAUTION]
 > Free endpoints are for **test data only**. They can be rate-limited, may be withdrawn at any time, and their providers may train on or retain prompts. **Never send work, customer, or confidential data to a `:free` model.**
