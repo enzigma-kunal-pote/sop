@@ -84,9 +84,9 @@ Scripting QA users may use the following **free** (`:free`) models for QA script
 
 ### Step 1 — Open Settings
 
-Open OpenCode Desktop and click **Settings** on the Home screen.
+Open OpenCode Desktop. Click the **☰ (three-line) menu** in the top-left corner, then select **File → Settings**. (You can also click **Settings** in the Home screen sidebar.)
 
-![Step 1 – Open Settings from the Home screen](SOP_OpenCode_API_Key_Guide_images/01-open-settings.png)
+![Step 1 – Open Settings](SOP_OpenCode_API_Key_Guide_images/01-open-settings.png)
 
 ### Step 2 — Open Providers
 
@@ -126,4 +126,4 @@ Select your preferred OpenRouter model from the approved list above — paid, da
 
 ---
 
-*End of document — SOP-OpenCode API Key Setup & User Guide, v1.5 (effective 12/12/2026).*
+*End of document — SOP-OpenCode API Key Setup & User Guide.*
